@@ -1,27 +1,23 @@
 {
-  "name": "bot-telegram-ml",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "ml-bot-offer",
+  "version": "2.0.0",
+  "description": "Bot de Telegram que busca ofertas en Mercado Libre y avisa todos los días.",
+  "main": "src/index.js",
+  "private": true,
   "engines": {
-    "node": "18.x"
+    "node": ">=20.12"
   },
+  "packageManager": "pnpm@10.30.2",
   "scripts": {
-    "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon index.js"
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "buscar": "node src/cli.js",
+    "diagnostico": "node src/diagnostico.js",
+    "test": "node --test test/*.test.js"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^1.4.0",
-    "dotenv": "^16.3.1",
-    "mongoose": "^7.4.0",
-    "node-telegram-bot-api": "^0.61.0",
-    "nodemailer": "^6.9.4"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
+    "mongoose": "^9.13.2",
+    "nodemailer": "^10.6.3"
   }
 }
